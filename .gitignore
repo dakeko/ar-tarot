@@ -1,4 +1,6 @@
 .DS_Store
 
-# 元の動画（the_fool.mp4）。軽くすると逆に大きくなったので、00_fool.mp4 としてそのまま使う
-assets/videos/the_fool.mp4
+# 元の動画（ElevenLabsで作ったまま・約8MB と、964に変えたもの）はパソコンにだけ残す
+# 00_fool.mp4 は thefool1080.mp4 を avconvert の Preset960x540 で軽くしたもの
+assets/videos/thefool1080.mp4
+assets/videos/thefool964.mp4
