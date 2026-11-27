@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>動くタロット</title>
+    <link rel="preconnect" href="https://aframe.io">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
+    <link rel="stylesheet" href="js/ar-core.css">
+</head>
+
+<body>
+    <script>
+        window.AR_CONFIG = {
+
+            // 0 ザ・フール（サンプル）。カードが増えたら、カードごとに動画を切り替えるしくみを足す
+            video: 'assets/videos/00_fool_light.mp4',
+
+            // カードの縦横比（ターゲットの画像 482 × 800 から）
+            width: 1,
+            height: 1.66,
+
+            intro: 'タロットカード 0<br>ザ・フール',
+            message: 'カメラを準備しています…<br>準備ができたらカードをかざしてください',
+
+            links: [],
+
+            debug: false
+
+        };
+    </script>
+    <script src="js/ar-core.js"></script>
+</body>
+
+</html>
