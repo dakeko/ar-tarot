@@ -1,4 +1,4 @@
 .DS_Store
 
-# 元の動画（約12MB）はパソコンにだけ残す
-assets/videos/thefool.mp4
+# 元の動画（the_fool.mp4）。軽くすると逆に大きくなったので、00_fool.mp4 としてそのまま使う
+assets/videos/the_fool.mp4
