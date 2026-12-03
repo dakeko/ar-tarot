@@ -4,3 +4,6 @@
 # 00_fool.mp4 は thefool1080.mp4 を avconvert の Preset960x540 で軽くしたもの
 assets/videos/thefool1080.mp4
 assets/videos/thefool964.mp4
+
+# 1909年版のカード画像（ウィキメディア・コモンズ、パブリックドメイン）。素材なのでパソコンにだけ置く
+cards-1909/
